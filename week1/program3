@@ -1,0 +1,12 @@
+
+# Creating strings
+str1 = "Hello"
+str2 = "World"
+
+# Concatenation
+full_str = str1 + " " + str2
+print("Concatenated String:", full_str)
+
+# Accessing sub-strings
+print("First 5 characters:", full_str[0:5])
+print("Last 5 characters:", full_str[-5:])

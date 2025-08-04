@@ -1,0 +1,4 @@
+import time
+
+# Print current date and time in the specified format
+print("Current Date:", time.strftime("%a %b %d %H:%M:%S IST %Y"))

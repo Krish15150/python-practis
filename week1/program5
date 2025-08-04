@@ -1,0 +1,11 @@
+# Creating a list
+my_list = [1, 2, 3]
+print("Original List:", my_list)
+
+# Appending to list
+my_list.append(4)
+print("After Append:", my_list)
+
+# Removing from list
+my_list.remove(2)
+print("After Removing 2:", my_list)
